@@ -1,0 +1,52 @@
+﻿@{
+    ViewData["Title"] = "DevConnect - Login";
+}
+<link rel="stylesheet" href="~/css/login.css">
+
+<script defer>
+    const usuarioNovoCadastrado = "@TempData["UsuarioNovoCadastrado"]";
+
+    if(usuarioNovoCadastrado == "Cadastrado"){
+        alert("Usuário cadastrado com sucesso 😄");
+    }
+</script>
+
+<h1>Tela principal login</h1>
+<main>
+    <div>
+        <!-- formulario -->
+        <form id="formulario" class="estilo-formulario">
+            <img src="/images/logo-devconnect-lg.svg" alt="">
+
+            <div>
+                <label for="">Nome de usuário:</label>
+                <input type="text" name="" id="">
+            </div>
+            <div>
+                <label for="">Senha:</label>
+                <input type="password" name="" id="">
+            </div>
+
+            <button type="submit" class="formulario-botao-azul">Entrar</button>
+
+            <p>ou</p>
+
+            <a href="#">Esqueceu a senha?</a>
+        </form>
+
+        <!-- seção cadastro -->
+        <section id="secao-cadastro" class="estilo-formulario">
+            <p>Não tem uma conta? <a href="../pages/cadastro.html">Cadastre-se</a></p>
+        </section>
+
+        <p class="informacao-aplicativo">Obtenha o aplicativo.</p>
+
+        <!-- seção instalação -->
+        <section id="secao-instalacao">
+            <img src="/images/app-store.svg" alt="Imagem informando para baixar no app store.">
+
+            <img src="/images/google-play.svg" alt="Imagem informando para baixar no play store.">
+        </section>
+
+    </div>
+</main>
